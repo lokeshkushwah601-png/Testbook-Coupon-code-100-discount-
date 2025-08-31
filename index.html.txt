@@ -40,7 +40,7 @@
 </head>
 <body>
   <div class="container">
-    <h1>Exclusive Testbook Coupon</h1>
+    <h1>100% discount Testbook Coupon code</h1>
     <p>Use my special coupon code and get instant discount on Testbook!</p>
     <h2 style="color: green;">Code: BXZUE8</h2>
     <a class="button" href="https://link.testbook.com/SkJ0aQI06zb?tbreferrer=BXZUE8" target="_blank">
@@ -48,4 +48,5 @@
     </a>
   </div>
 </body>
+
 </html>
