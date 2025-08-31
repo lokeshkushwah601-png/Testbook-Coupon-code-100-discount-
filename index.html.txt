@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Testbook Coupon Code</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #f9f9f9;
+      color: #333;
+      padding: 50px;
+    }
+    .container {
+      background: #fff;
+      border-radius: 12px;
+      padding: 30px;
+      max-width: 400px;
+      margin: auto;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    h1 {
+      color: #1a73e8;
+    }
+    a.button {
+      display: inline-block;
+      background: #1a73e8;
+      color: #fff;
+      padding: 12px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 18px;
+      margin-top: 20px;
+    }
+    a.button:hover {
+      background: #155ab6;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Exclusive Testbook Coupon</h1>
+    <p>Use my special coupon code and get instant discount on Testbook!</p>
+    <h2 style="color: green;">Code: BXZUE8</h2>
+    <a class="button" href="https://link.testbook.com/SkJ0aQI06zb?tbreferrer=BXZUE8" target="_blank">
+      Apply Coupon Now
+    </a>
+  </div>
+</body>
+</html>
